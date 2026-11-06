@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2513832369109529');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2513832369109529&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <title>WhatsApp Contact</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Poppins -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0a0a0a;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .bg-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.5;
+            z-index: 0;
+            animation: float 10s infinite ease-in-out alternate;
+        }
+
+        .orb-1 {
+            width: 400px;
+            height: 400px;
+            background: #25D366;
+            top: -100px;
+            left: -100px;
+        }
+
+        .orb-2 {
+            width: 500px;
+            height: 500px;
+            background: #128C7E;
+            bottom: -150px;
+            right: -100px;
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(50px, 50px) scale(1.1); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            z-index: 10;
+        }
+
+        .rotating-ring {
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            background: conic-gradient(from 0deg, transparent 0%, transparent 40%, #25D366 100%);
+            animation: rotate 2s linear infinite;
+            z-index: 1;
+        }
+
+        .rotating-ring::after {
+            content: '';
+            position: absolute;
+            inset: 4px;
+            background: #111b21;
+            border-radius: 50%;
+        }
+
+        @keyframes rotate {
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse-shadow {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .btn-pulse {
+            animation: pulse-shadow 2s infinite;
+        }
+
+        .glow-text {
+            text-shadow: 0 2px 15px rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center relative px-4">
+
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <main class="w-full max-w-[400px] glass-card rounded-3xl p-8 relative flex flex-col items-center">
+
+        <div class="relative w-28 h-28 mb-6 mt-2 flex items-center justify-center">
+            <div class="rotating-ring"></div>
+            <div class="relative z-10 w-24 h-24 bg-[#111b21] rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(37,211,102,0.4)]">
+                <i class="fa-brands fa-whatsapp text-6xl text-[#25D366]"></i>
+            </div>
+        </div>
+
+        <h1 class="text-3xl font-extrabold text-white mb-2 text-center glow-text tracking-wide">
+            Get In Touch
+        </h1>
+
+        <p class="text-gray-300 font-medium text-sm mb-6 text-center">
+            Get Your !d
+        </p>
+
+        <div class="flex items-center justify-center gap-4 w-full mb-8 text-sm font-semibold text-gray-200 bg-white/5 py-2.5 px-4 rounded-xl border border-white/5">
+            <div class="flex items-center gap-1.5">
+                <span>✅</span>
+                <span>100% Trusted</span>
+            </div>
+            <div class="w-[1px] h-4 bg-white/20"></div>
+            <div class="flex items-center gap-1.5">
+                <span>⚡</span>
+                <span>Instant Reply</span>
+            </div>
+        </div>
+
+        <div class="w-full bg-black/40 border border-[#25D366]/30 rounded-2xl p-4 flex flex-col sm:flex-row justify-center items-center gap-2 mb-8 shadow-inner relative overflow-hidden">
+            <div class="absolute inset-0 bg-[#25D366]/5 blur-xl"></div>
+            <span class="text-gray-300 text-xs font-bold tracking-widest uppercase relative z-10">Offer Ends In:</span>
+            <span id="timer" class="text-[#25D366] font-bold text-xl tabular-nums tracking-wider relative z-10 filter drop-shadow-[0_0_8px_rgba(37,211,102,0.8)]">10:00</span>
+        </div>
+
+        <a id="whatsappButton"
+           href="https://wa.me/919128854142"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="w-full bg-[#25D366] hover:bg-[#20ba59] text-black font-extrabold py-4 px-6 rounded-full flex items-center justify-center gap-3 transition-all duration-300 transform hover:-translate-y-1 btn-pulse">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+            <span class="text-[15px] sm:text-base tracking-wide uppercase">MESSAGE ON WHATSAPP</span>
+        </a>
+
+        <p class="text-[10px] text-gray-400 mt-5 uppercase tracking-widest font-medium opacity-70">
+            <i class="fa-solid fa-lock mr-1 text-[9px]"></i>
+            100% Secure & Verified
+        </p>
+    </main>
+
+    <script>
+        function getCookie(name) {
+            const cookies = document.cookie.split(';');
+            for (const cookie of cookies) {
+                const parts = cookie.trim().split('=');
+                const key = parts.shift();
+                const value = parts.join('=');
+                if (key === name) {
+                    return value ? decodeURIComponent(value) : null;
+                }
+            }
+            return null;
+        }
+
+        function getUrlParameter(name) {
+            const params = new URLSearchParams(window.location.search);
+            return params.get(name);
+        }
+
+        function generateTrackingId() {
+            if (window.crypto && typeof crypto.randomUUID === 'function') {
+                return crypto.randomUUID();
+            }
+            return Date.now().toString(36) + '-' + Math.random().toString(36).substring(2, 12);
+        }
+
+        let trackingId = localStorage.getItem('wa_tracking_id');
+        if (!trackingId) {
+            trackingId = generateTrackingId();
+            localStorage.setItem('wa_tracking_id', trackingId);
+        }
+
+        const fbclid = getUrlParameter('fbclid');
+        const fbp = getCookie('_fbp');
+        const existingFbc = getCookie('_fbc');
+
+        let fbc = existingFbc;
+        if (fbclid) {
+            fbc = `fb.1.${Date.now()}.${fbclid}`;
+            document.cookie = `_fbc=${encodeURIComponent(fbc)}; path=/; max-age=7776000; SameSite=Lax`;
+        }
+
+        const attribution = {
+            tracking_id: trackingId,
+            fbclid: fbclid,
+            fbc: fbc,
+            fbp: fbp,
+            landing_page: window.location.href,
+            landing_time: new Date().toISOString()
+        };
+
+        localStorage.setItem('wa_attribution', JSON.stringify(attribution));
+        window.WA_ATTRIBUTION = attribution;
+
+        console.log('WhatsApp Attribution:', attribution);
+
+        const whatsappButton = document.getElementById('whatsappButton');
+
+        // Create a short server-side attribution token. The token is placed
+        // in the prefilled WhatsApp message so the webhook can reconnect
+        // the WhatsApp conversation with this landing-page visit.
+        let waAttributionToken = localStorage.getItem('wa_attribution_token');
+        if (!waAttributionToken) {
+            if (window.crypto && typeof crypto.randomUUID === 'function') {
+                waAttributionToken = crypto.randomUUID().replace(/-/g, '').slice(0, 12);
+            } else {
+                waAttributionToken = Date.now().toString(36) + Math.random().toString(36).slice(0, 8);
+            }
+            localStorage.setItem('wa_attribution_token', waAttributionToken);
+        }
+
+        const saveAttribution = async () => {
+            try {
+                await fetch('/api/track-attribution', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        token: waAttributionToken,
+                        ...window.WA_ATTRIBUTION
+                    }),
+                    keepalive: true
+                });
+            } catch (error) {
+                console.warn('Attribution save failed:', error);
+            }
+        };
+
+        saveAttribution();
+
+        // Keep the attribution token invisible to the customer.
+        // WhatsApp receives zero-width Unicode characters after the visible
+        // message, and the webhook decodes them back into the token.
+        // The old visible [REF:...] format remains supported by the webhook
+        // for backward compatibility.
+        const base36Alphabet = '0123456789abcdefghijklmnopqrstuvwxyz';
+
+        function encodeHiddenAttributionToken(token) {
+            let bits = '';
+            for (const char of String(token).toLowerCase()) {
+                const value = base36Alphabet.indexOf(char);
+                if (value < 0) continue;
+                bits += value.toString(2).padStart(6, '0');
+            }
+
+            const zeroWidthBits = bits
+                .split('')
+                .map(bit => bit === '1' ? '\u200C' : '\u200B')
+                .join('');
+
+            return '\u2063' + zeroWidthBits + '\u2063';
+        }
+
+        const hiddenAttributionToken = encodeHiddenAttributionToken(waAttributionToken);
+
+        whatsappButton.href =
+            'https://wa.me/919128854142?text=' +
+            encodeURIComponent('Hi! I\'m interested in your advertising services.' + hiddenAttributionToken);
+
+        whatsappButton.addEventListener('click', function () {
+            const clickData = {
+                ...window.WA_ATTRIBUTION,
+                attribution_token: waAttributionToken,
+                whatsapp_click_time: new Date().toISOString()
+            };
+
+            localStorage.setItem('wa_whatsapp_click', JSON.stringify(clickData));
+            saveAttribution();
+            console.log('WhatsApp Click:', clickData);
+        });
+
+        let totalSeconds = 600;
+        const timerDisplay = document.getElementById('timer');
+
+        function updateTimer() {
+            if (totalSeconds <= 0) {
+                timerDisplay.innerText = '00:00';
+                return;
+            }
+
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            const displayMinutes = minutes < 10 ? '0' + minutes : minutes;
+            const displaySeconds = seconds < 10 ? '0' + seconds : seconds;
+
+            timerDisplay.innerText = `${displayMinutes}:${displaySeconds}`;
+            totalSeconds--;
+        }
+
+        updateTimer();
+        setInterval(updateTimer, 1000);
+    </script>
+</body>
+</html>
